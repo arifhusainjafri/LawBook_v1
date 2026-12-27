@@ -1,0 +1,6 @@
+{
+  "name": "LawBook AI",
+  "description": "Indian legal research workspace for lawyers and students with verified citations, careful scan reading, case isolation, and structured drafting tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
